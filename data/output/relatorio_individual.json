@@ -1,0 +1,50 @@
+[
+    {
+        "id":1,
+        "nome":"Ana Souza",
+        "area":"Vendas",
+        "salario":4500.0,
+        "bonus_percentual":0.1,
+        "bonus_final":1450.0
+    },
+    {
+        "id":2,
+        "nome":"Bruno Lima",
+        "area":"TI",
+        "salario":7000.0,
+        "bonus_percentual":0.05,
+        "bonus_final":1350.0
+    },
+    {
+        "id":3,
+        "nome":"Carla Mota",
+        "area":"Financeiro",
+        "salario":0.0,
+        "bonus_percentual":0.2,
+        "bonus_final":1000.0
+    },
+    {
+        "id":7,
+        "nome":"Fernando Dias",
+        "area":"Vendas",
+        "salario":4800.0,
+        "bonus_percentual":0.07,
+        "bonus_final":1336.0
+    },
+    {
+        "id":9,
+        "nome":"Maria Alves",
+        "area":"TI",
+        "salario":6100.0,
+        "bonus_percentual":0.12,
+        "bonus_final":1732.0
+    },
+    {
+        "id":10,
+        "nome":"Pedro Santos",
+        "area":"Opera\u00e7\u00f5es",
+        "salario":5100.0,
+        "bonus_percentual":0.08,
+        "bonus_final":1408.0
+    }
+]

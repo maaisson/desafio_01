@@ -1,0 +1,5 @@
+id,nome,area,salario,bonus_percentual,motivo_erro
+4,Daniel 9,TI,5200,0.1,"nome: Value error, Nome do funcionário não pode conter números."
+5,,RH,3800,0.15,nome: Input should be a valid string
+6,Elisa Prado,Financeiro,6100,-0.05,bonus_percentual: Input should be greater than or equal to 0
+8,João Silva,Operações,5300,abc,"bonus_percentual: Input should be a valid number, unable to parse string as a number"
